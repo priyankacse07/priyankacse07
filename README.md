@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Priyanka Bhatt👋
 
-<!--
-**priyankacse07/priyankacse07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 First-Year B.Tech CSE Student
 
-Here are some ideas to get you started:
+☁️ Specialization: Cloud Computing & Machine Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+- Python
+- C++
+- Git & GitHub
+- Data Structures
+
+## 2026 Goals
+- Build 10 mini projects
+- Learn DSA
+- Participate in hackathons
